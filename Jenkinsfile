@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DEPLOY_DIR = 'C:\\deployments\\php-demo'
+        DEPLOY_DIR = 'C:\\deployments\\php-demo' //this will deploy the code to this directory
     }
 
     stages {
